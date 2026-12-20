@@ -222,11 +222,20 @@
     h2 { font-size: 1.45rem; letter-spacing: -0.02em; margin-top: 4px; }
 
     .p5-box {
-      position: relative; height: 170px; border: 1px solid var(--border); border-radius: 16px; overflow: hidden; background: #07090e;
+      position: relative; height: 220px; border: 1px solid var(--border); border-radius: 16px; overflow: hidden;
+      background: radial-gradient(circle at 50% 45%, rgba(37, 211, 102, 0.08), #07090e 72%);
+      cursor: crosshair;
     }
-    #p5-grid { width: 100%; height: 100%; }
+    #p5-grid { width: 100%; height: 100%; position: relative; }
+    #p5-grid canvas { display: block; width: 100% !important; height: 100% !important; }
+    .p5-hud {
+      position: absolute; top: 10px; left: 14px; z-index: 2; pointer-events: none;
+      padding: 4px 10px; border-radius: 999px; font-size: 11px; letter-spacing: 0.08em;
+      text-transform: uppercase; color: var(--mint); border: 1px solid var(--mint-soft);
+      background: rgba(4, 5, 7, 0.84); backdrop-filter: blur(6px);
+    }
     .p5-caption {
-      position: absolute; bottom: 8px; left: 14px; right: 14px; display: flex; justify-content: space-between;
+      position: absolute; bottom: 8px; left: 14px; right: 14px; z-index: 2; display: flex; justify-content: space-between;
       font-size: 11px; color: var(--muted); pointer-events: none;
     }
 
@@ -357,14 +366,15 @@
     <section id="lattice">
       <div class="sec-head">
         <div>
-          <div class="sec-kicker">Interactive Telemetry Canvas</div>
-          <h2>Signal Lattice (p5.js · Three.js · GSAP)</h2>
+          <div class="sec-kicker">Interactive System Map</div>
+          <h2>AEMY Signal Topology</h2>
         </div>
-        <span class="mono" style="font-size:12px;color:var(--muted)">Move cursor across nodes</span>
+        <span class="mono" style="font-size:12px;color:var(--muted)">Hover or click any node to trace links</span>
       </div>
       <div class="p5-box">
-        <div id="p5-grid" aria-label="Interactive generative node topology"></div>
-        <div class="p5-caption"><span>Move cursor to connect nodes</span><span>Three.js · GSAP · Anime.js · p5.js · Transformers.js</span></div>
+        <div id="p5-hud" class="p5-hud mono">MESH ONLINE · 14 NODES</div>
+        <div id="p5-grid" aria-label="Interactive ecosystem signal topology"></div>
+        <div class="p5-caption"><span>Move cursor to route signals · Click to pulse</span><span>AEMY Core · MitraOS · superhypersource</span></div>
       </div>
     </section>
 
@@ -379,15 +389,15 @@
       <div class="search-box">
         <div class="search-row">
           <input id="hub-search" type="search" placeholder="Search systems (e.g. 'prompt injection', 'android adb', 'finops', 'jewellery', 'whatsapp')..." aria-label="Search flagship systems" />
-          <button id="hub-ai-btn" class="btn btn-secondary" type="button">Enable Transformers.js Vector Search ⚡</button>
+          <button id="hub-ai-btn" class="btn btn-secondary" type="button">Semantic Vector Search ⚡</button>
         </div>
         <div class="filter-pills" role="tablist" aria-label="Filter systems by category">
-          <button class="pill-btn active" data-cat="all" type="button">All Systems (9)</button>
+          <button class="pill-btn active" data-cat="all" type="button">All Systems (10)</button>
           <button class="pill-btn" data-cat="security" type="button">AI Security &amp; FinOps</button>
           <button class="pill-btn" data-cat="mcp" type="button">MCP &amp; Agents</button>
           <button class="pill-btn" data-cat="msme" type="button">MSME &amp; Ventures</button>
         </div>
-        <div id="hub-ai-status" class="search-meta">Instant keyword + category filter active · Optional in-browser MiniLM embeddings via Transformers.js.</div>
+        <div id="hub-ai-status" class="search-meta">Instant keyword + category filter active · Optional in-browser semantic ranking available.</div>
       </div>
 
       <div class="grid" id="hub-grid">
@@ -471,6 +481,15 @@
           </div>
           <div class="card-actions"><a href="https://github.com/1nsharma/mcp-forge" target="_blank" rel="noreferrer">mcp-forge ↗</a><a class="demo" href="https://superhypersource.github.io/super-cli/" target="_blank" rel="noreferrer">super-cli Live ↗</a></div>
         </article>
+
+        <article class="card" data-cat="mcp" data-search="uniforge universal-engineering-os modular polyglot workspace control plane cli plugins">
+          <div>
+            <h3>UNIFORGE · Universal Engineering OS</h3>
+            <p>13-layer modular engineering architecture spanning control plane, domain apps, AI agents, plugins, data &amp; observability.</p>
+            <div class="tags"><span class="tag">Apache 2.0</span><span class="tag">13 Layers</span><span class="tag">Polyglot</span></div>
+          </div>
+          <div class="card-actions"><a href="https://github.com/1nsharma-labs/Universal-Engineering-OS" target="_blank" rel="noreferrer">GitHub ↗</a><a class="demo" href="https://1nsharma-labs.github.io/1nsharma-labs/" target="_blank" rel="noreferrer">Org Catalog ↗</a></div>
+        </article>
       </div>
     </section>
 
@@ -517,7 +536,7 @@
           <div style="font-size:12px;color:var(--muted);margin-top:4px">MitraOS, Dukan Doctor, TapSolar, PetsJanu, Kanha, Tulika</div>
         </a>
       </div>
-      <div style="font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--gold);font-weight:700;margin-bottom:.65rem">Curated Open-Source Ecosystem Stack (30 Repos Integrated)</div>
+      <div style="font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--gold);font-weight:700;margin-bottom:.65rem">Integrated Engineering &amp; Open-Source Collection (30+ Repos · JS/TS/AI/CLI)</div>
       <div style="display:flex;flex-wrap:wrap;gap:8px">
         <a href="https://github.com/westpoint-io/mimik" target="_blank" rel="noreferrer" title="Guide Me Interactive Demo Replay" style="font-size:11px;padding:5px 10px;border-radius:999px;border:1px solid var(--border);background:rgba(255,255,255,0.03);color:#e4e4e7;text-decoration:none">westpoint-io/mimik</a><a href="https://github.com/murathany7/reel-studio" target="_blank" rel="noreferrer" title="HTML -> MP4 Marketing Reels" style="font-size:11px;padding:5px 10px;border-radius:999px;border:1px solid var(--border);background:rgba(255,255,255,0.03);color:#e4e4e7;text-decoration:none">murathany7/reel-studio</a><a href="https://github.com/vercel-labs/agent-browser" target="_blank" rel="noreferrer" title="Browser Automation CLI" style="font-size:11px;padding:5px 10px;border-radius:999px;border:1px solid var(--border);background:rgba(255,255,255,0.03);color:#e4e4e7;text-decoration:none">vercel-labs/agent-browser</a><a href="https://github.com/Panniantong/Agent-Reach" target="_blank" rel="noreferrer" title="Zero-Fee Web Agent Eyes" style="font-size:11px;padding:5px 10px;border-radius:999px;border:1px solid var(--border);background:rgba(255,255,255,0.03);color:#e4e4e7;text-decoration:none">Panniantong/Agent-Reach</a><a href="https://github.com/better-auth/better-auth" target="_blank" rel="noreferrer" title="TypeScript Auth Framework" style="font-size:11px;padding:5px 10px;border-radius:999px;border:1px solid var(--border);background:rgba(255,255,255,0.03);color:#e4e4e7;text-decoration:none">better-auth/better-auth</a><a href="https://github.com/every-app/open-seo" target="_blank" rel="noreferrer" title="Open-Source SEO Suite" style="font-size:11px;padding:5px 10px;border-radius:999px;border:1px solid var(--border);background:rgba(255,255,255,0.03);color:#e4e4e7;text-decoration:none">every-app/open-seo</a><a href="https://github.com/usestrix/strix" target="_blank" rel="noreferrer" title="AI Security Pentesting" style="font-size:11px;padding:5px 10px;border-radius:999px;border:1px solid var(--border);background:rgba(255,255,255,0.03);color:#e4e4e7;text-decoration:none">usestrix/strix</a><a href="https://github.com/ruvnet/ruflo" target="_blank" rel="noreferrer" title="Multi-Agent Swarm Harness" style="font-size:11px;padding:5px 10px;border-radius:999px;border:1px solid var(--border);background:rgba(255,255,255,0.03);color:#e4e4e7;text-decoration:none">ruvnet/ruflo</a><a href="https://github.com/ibelick/ui-skills" target="_blank" rel="noreferrer" title="UI Design Engineer Skills" style="font-size:11px;padding:5px 10px;border-radius:999px;border:1px solid var(--border);background:rgba(255,255,255,0.03);color:#e4e4e7;text-decoration:none">ibelick/ui-skills</a><a href="https://github.com/meta/astryx" target="_blank" rel="noreferrer" title="Open-Source Design System" style="font-size:11px;padding:5px 10px;border-radius:999px;border:1px solid var(--border);background:rgba(255,255,255,0.03);color:#e4e4e7;text-decoration:none">meta/astryx</a><a href="https://github.com/VoltAgent/awesome-design-md" target="_blank" rel="noreferrer" title="Agent DESIGN.md Specs" style="font-size:11px;padding:5px 10px;border-radius:999px;border:1px solid var(--border);background:rgba(255,255,255,0.03);color:#e4e4e7;text-decoration:none">VoltAgent/awesome-design-md</a><a href="https://github.com/marmelab/atomic-crm" target="_blank" rel="noreferrer" title="React + Supabase CRM" style="font-size:11px;padding:5px 10px;border-radius:999px;border:1px solid var(--border);background:rgba(255,255,255,0.03);color:#e4e4e7;text-decoration:none">marmelab/atomic-crm</a><a href="https://github.com/marmelab/shadcn-admin-kit" target="_blank" rel="noreferrer" title="Admin Component Kit" style="font-size:11px;padding:5px 10px;border-radius:999px;border:1px solid var(--border);background:rgba(255,255,255,0.03);color:#e4e4e7;text-decoration:none">marmelab/shadcn-admin-kit</a><a href="https://github.com/lucasmarkes/hairline" target="_blank" rel="noreferrer" title="Pointer-Reactive Isometric UI" style="font-size:11px;padding:5px 10px;border-radius:999px;border:1px solid var(--border);background:rgba(255,255,255,0.03);color:#e4e4e7;text-decoration:none">lucasmarkes/hairline</a><a href="https://github.com/googleworkspace/cli" target="_blank" rel="noreferrer" title="Google Workspace API CLI" style="font-size:11px;padding:5px 10px;border-radius:999px;border:1px solid var(--border);background:rgba(255,255,255,0.03);color:#e4e4e7;text-decoration:none">googleworkspace/cli</a><a href="https://github.com/totalumlabs/ai-app-builder-open" target="_blank" rel="noreferrer" title="Open Next.js AI Builder" style="font-size:11px;padding:5px 10px;border-radius:999px;border:1px solid var(--border);background:rgba(255,255,255,0.03);color:#e4e4e7;text-decoration:none">totalumlabs/ai-app-builder-open</a><a href="https://github.com/sirioberati/YouTube-AI-Motion-Graphics" target="_blank" rel="noreferrer" title="Explainer Motion Graphics" style="font-size:11px;padding:5px 10px;border-radius:999px;border:1px solid var(--border);background:rgba(255,255,255,0.03);color:#e4e4e7;text-decoration:none">sirioberati/YouTube-AI-Motion-Graphics</a><a href="https://github.com/pyang5166/gbro-collage-broll" target="_blank" rel="noreferrer" title="B-Roll Motion Skill" style="font-size:11px;padding:5px 10px;border-radius:999px;border:1px solid var(--border);background:rgba(255,255,255,0.03);color:#e4e4e7;text-decoration:none">pyang5166/gbro-collage-broll</a><a href="https://github.com/dylantarre/animation-principles" target="_blank" rel="noreferrer" title="12 Animation Principles" style="font-size:11px;padding:5px 10px;border-radius:999px;border:1px solid var(--border);background:rgba(255,255,255,0.03);color:#e4e4e7;text-decoration:none">dylantarre/animation-principles</a><a href="https://github.com/mromidev/claude-animated-shorts" target="_blank" rel="noreferrer" title="Three.js + Remotion Shorts" style="font-size:11px;padding:5px 10px;border-radius:999px;border:1px solid var(--border);background:rgba(255,255,255,0.03);color:#e4e4e7;text-decoration:none">mromidev/claude-animated-shorts</a><a href="https://github.com/nextwork-projects/ai-video-editor-cooked" target="_blank" rel="noreferrer" title="AI Video Editing" style="font-size:11px;padding:5px 10px;border-radius:999px;border:1px solid var(--border);background:rgba(255,255,255,0.03);color:#e4e4e7;text-decoration:none">nextwork-projects/ai-video-editor-cooked</a><a href="https://github.com/reanimate/reanimate" target="_blank" rel="noreferrer" title="Declarative SVG Animations" style="font-size:11px;padding:5px 10px;border-radius:999px;border:1px solid var(--border);background:rgba(255,255,255,0.03);color:#e4e4e7;text-decoration:none">reanimate/reanimate</a><a href="https://github.com/reacherhq/check-if-email-exists" target="_blank" rel="noreferrer" title="Email Verification Engine" style="font-size:11px;padding:5px 10px;border-radius:999px;border:1px solid var(--border);background:rgba(255,255,255,0.03);color:#e4e4e7;text-decoration:none">reacherhq/check-if-email-exists</a><a href="https://github.com/WordPress/openverse" target="_blank" rel="noreferrer" title="Open-License Media Index" style="font-size:11px;padding:5px 10px;border-radius:999px;border:1px solid var(--border);background:rgba(255,255,255,0.03);color:#e4e4e7;text-decoration:none">WordPress/openverse</a><a href="https://github.com/DietrichGebert/ponytail" target="_blank" rel="noreferrer" title="Senior Dev Agent Skill" style="font-size:11px;padding:5px 10px;border-radius:999px;border:1px solid var(--border);background:rgba(255,255,255,0.03);color:#e4e4e7;text-decoration:none">DietrichGebert/ponytail</a><a href="https://github.com/codecrafters-io/build-your-own-x" target="_blank" rel="noreferrer" title="Systems Engineering Guides" style="font-size:11px;padding:5px 10px;border-radius:999px;border:1px solid var(--border);background:rgba(255,255,255,0.03);color:#e4e4e7;text-decoration:none">codecrafters-io/build-your-own-x</a><a href="https://github.com/morluto/rea" target="_blank" rel="noreferrer" title="RE & Reimagine Tools" style="font-size:11px;padding:5px 10px;border-radius:999px;border:1px solid var(--border);background:rgba(255,255,255,0.03);color:#e4e4e7;text-decoration:none">morluto/rea</a><a href="https://github.com/zhojyu/nedo" target="_blank" rel="noreferrer" title="Neural Deformable Optimizer" style="font-size:11px;padding:5px 10px;border-radius:999px;border:1px solid var(--border);background:rgba(255,255,255,0.03);color:#e4e4e7;text-decoration:none">zhojyu/nedo</a><a href="https://github.com/testthedocs/awesome-docs" target="_blank" rel="noreferrer" title="Documentation Stack" style="font-size:11px;padding:5px 10px;border-radius:999px;border:1px solid var(--border);background:rgba(255,255,255,0.03);color:#e4e4e7;text-decoration:none">testthedocs/awesome-docs</a><a href="https://github.com/ai-for-developers/awesome-ai-coding-tools" target="_blank" rel="noreferrer" title="AI Coding Infrastructure" style="font-size:11px;padding:5px 10px;border-radius:999px;border:1px solid var(--border);background:rgba(255,255,255,0.03);color:#e4e4e7;text-decoration:none">ai-for-developers/awesome-ai-coding-tools</a>
       </div>
@@ -574,9 +593,9 @@
       const bar = document.getElementById('aemy-mimik-bar');
       if (!btn || !bar) return;
       const steps = [
-        { sel: '#systems', txt: 'Step 1/3: Filter PromptArmor, TokenArmor, DroidArmor, MitraOS & Frontier Munim ERP — or enable Transformers.js neural vector search.' },
+        { sel: '#systems', txt: 'Step 1/3: Filter PromptArmor, TokenArmor, DroidArmor, MitraOS & Frontier Munim ERP — or enable local semantic ranking.' },
         { sel: '#clients', txt: 'Step 2/3: Inspect deployed client storefronts including PetsJanu, Banke Bihari Traders, Kanha Interiors & Tulika Salon.' },
-        { sel: '#mimik-demos', txt: 'Step 3/3: Launch playable Mimik tours for Munim Jewellery ERP & Royal D2C Engine, or explore AEMY Org Portal.' }
+        { sel: '#mimik-demos', txt: 'Step 3/3: Launch playable product walkthroughs for Munim Jewellery ERP & Royal D2C Engine, or explore AEMY Org Portal.' }
       ];
       let idx = 0, lastEl = null;
       const show = (i) => {
@@ -599,94 +618,272 @@
 
   <script type="module">
     const reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    const onReady = (fn) => (document.readyState === 'loading' ? window.addEventListener('DOMContentLoaded', fn, { once: true }) : fn());
 
     if (!reduced) {
-      try {
-        const THREE = await import('https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js');
-        const canvas = document.getElementById('three-hero');
-        const renderer = new THREE.WebGLRenderer({ canvas, alpha: true, antialias: true });
-        renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 2));
-        renderer.setSize(window.innerWidth, window.innerHeight);
-        const scene = new THREE.Scene();
-        const camera = new THREE.PerspectiveCamera(50, window.innerWidth / window.innerHeight, 0.1, 100);
-        camera.position.z = 6;
-        const count = 220;
-        const pos = new Float32Array(count * 3);
-        for (let i = 0; i < count * 3; i++) pos[i] = (Math.random() - 0.5) * 14;
-        const geo = new THREE.BufferGeometry();
-        geo.setAttribute('position', new THREE.BufferAttribute(pos, 3));
-        const pts = new THREE.Points(geo, new THREE.PointsMaterial({ color: 0x25d366, size: 0.045, transparent: true, opacity: 0.65 }));
-        scene.add(pts);
-        const knot = new THREE.Mesh(
-          new THREE.IcosahedronGeometry(1.8, 1),
-          new THREE.MeshBasicMaterial({ color: 0xc59b57, wireframe: true, transparent: true, opacity: 0.14 })
-        );
-        knot.position.set(2.4, 0.5, -1.5);
-        scene.add(knot);
-        let mx = 0, my = 0;
-        window.addEventListener('pointermove', (e) => {
-          mx = (e.clientX / window.innerWidth - 0.5) * 0.5;
-          my = (e.clientY / window.innerHeight - 0.5) * 0.5;
-        });
-        const tick = () => {
-          requestAnimationFrame(tick);
-          pts.rotation.y += 0.0008;
-          knot.rotation.y += 0.002;
-          knot.rotation.x += 0.001;
-          camera.position.x += (mx - camera.position.x) * 0.03;
-          camera.position.y += (-my - camera.position.y) * 0.03;
-          renderer.render(scene, camera);
-        };
-        tick();
-        window.addEventListener('resize', () => {
-          camera.aspect = window.innerWidth / window.innerHeight;
-          camera.updateProjectionMatrix();
+      // Non-blocking background 3D field — never suspends interactive topology or DOM setup
+      (async () => {
+        try {
+          const THREE = await import('https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js');
+          const canvas = document.getElementById('three-hero');
+          if (!canvas) return;
+          const renderer = new THREE.WebGLRenderer({ canvas, alpha: true, antialias: true });
+          renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 2));
           renderer.setSize(window.innerWidth, window.innerHeight);
-        });
-      } catch {}
+          const scene = new THREE.Scene();
+          const camera = new THREE.PerspectiveCamera(50, window.innerWidth / window.innerHeight, 0.1, 100);
+          camera.position.z = 6;
+          const count = 220;
+          const pos = new Float32Array(count * 3);
+          for (let i = 0; i < count * 3; i++) pos[i] = (Math.random() - 0.5) * 14;
+          const geo = new THREE.BufferGeometry();
+          geo.setAttribute('position', new THREE.BufferAttribute(pos, 3));
+          const pts = new THREE.Points(geo, new THREE.PointsMaterial({ color: 0x25d366, size: 0.045, transparent: true, opacity: 0.65 }));
+          scene.add(pts);
+          const knot = new THREE.Mesh(
+            new THREE.IcosahedronGeometry(1.8, 1),
+            new THREE.MeshBasicMaterial({ color: 0xc59b57, wireframe: true, transparent: true, opacity: 0.14 })
+          );
+          knot.position.set(2.4, 0.5, -1.5);
+          scene.add(knot);
+          let mx = 0, my = 0;
+          window.addEventListener('pointermove', (e) => {
+            mx = (e.clientX / window.innerWidth - 0.5) * 0.5;
+            my = (e.clientY / window.innerHeight - 0.5) * 0.5;
+          }, { passive: true });
+          const tick = () => {
+            requestAnimationFrame(tick);
+            pts.rotation.y += 0.0008;
+            knot.rotation.y += 0.002;
+            knot.rotation.x += 0.001;
+            camera.position.x += (mx - camera.position.x) * 0.03;
+            camera.position.y += (-my - camera.position.y) * 0.03;
+            renderer.render(scene, camera);
+          };
+          tick();
+          window.addEventListener('resize', () => {
+            camera.aspect = window.innerWidth / window.innerHeight;
+            camera.updateProjectionMatrix();
+            renderer.setSize(window.innerWidth, window.innerHeight);
+          });
+        } catch {}
+      })();
     }
 
-    window.addEventListener('DOMContentLoaded', () => {
+    onReady(() => {
       const p5Host = document.getElementById('p5-grid');
-      if (p5Host && window.p5) {
-        let active = true;
-        const pts = [];
-        new window.p5((p) => {
-          p.setup = () => {
-            p.createCanvas(p5Host.clientWidth || 900, 170);
-            for (let i = 0; i < 30; i++) pts.push({ x: p.random(p.width), y: p.random(p.height), vx: p.random(-0.5, 0.5), vy: p.random(-0.4, 0.4) });
-            if (reduced) p.noLoop();
+      const hud = document.getElementById('p5-hud');
+      if (p5Host) {
+        const labels = [
+          'SLASH', 'PromptArmor', 'TokenArmor', 'DroidArmor', 'SecretArmor', 'OmniMCP', 'DukaanMitra',
+          'Munim ERP', 'Royal D2C', 'HiveMesh', 'SuperCLI', 'UniForge', 'DevStack', 'TapSolar'
+        ];
+        const initMesh = (w, h) => labels.map((label, idx) => {
+          const cols = 7;
+          const col = idx % cols;
+          const row = Math.floor(idx / cols);
+          const x = ((col + 0.65) / (cols + 0.3)) * w + (row % 2 ? 12 : -12);
+          const y = (row === 0 ? 0.34 : 0.68) * h + Math.sin(idx * 1.3) * 10;
+          return {
+            label,
+            x, y,
+            vx: ((idx % 2 ? 1 : -1) * 0.28) + (Math.random() - 0.5) * 0.22,
+            vy: ((idx % 3 ? -1 : 1) * 0.22) + (Math.random() - 0.5) * 0.22,
+            r: idx < 4 ? 5.2 : 4.2,
+            gold: idx % 3 === 0
           };
-          p.windowResized = () => p.resizeCanvas(p5Host.clientWidth || 900, 170);
-          p.draw = () => {
-            if (!active) return;
-            p.background(7, 9, 14);
-            for (let i = 0; i < pts.length; i++) {
-              const a = pts[i];
-              a.x += a.vx; a.y += a.vy;
-              if (a.x < 0 || a.x > p.width) a.vx *= -1;
-              if (a.y < 0 || a.y > p.height) a.vy *= -1;
-              for (let j = i + 1; j < pts.length; j++) {
-                const b = pts[j];
-                const d = p.dist(a.x, a.y, b.x, b.y);
-                if (d < 120) {
-                  p.stroke(197, 155, 87, p.map(d, 0, 120, 130, 0));
-                  p.line(a.x, a.y, b.x, b.y);
+        });
+
+        const pulses = [];
+        const pointer = { x: -999, y: -999, active: false };
+
+        const stepTopology = (nodes, w, h, drawFn) => {
+          let locked = null;
+          let bestDist = 48;
+          for (const n of nodes) {
+            if (!reduced) {
+              n.x += n.vx;
+              n.y += n.vy;
+            }
+            if (n.x < 34 || n.x > w - 34) n.vx *= -1;
+            if (n.y < 30 || n.y > h - 32) n.vy *= -1;
+            n.x = Math.max(30, Math.min(w - 30, n.x));
+            n.y = Math.max(28, Math.min(h - 30, n.y));
+            if (pointer.active) {
+              const d = Math.hypot(n.x - pointer.x, n.y - pointer.y);
+              if (d < 130 && d > 8) {
+                n.x += (pointer.x - n.x) * 0.012;
+                n.y += (pointer.y - n.y) * 0.012;
+              }
+              if (d < bestDist) {
+                bestDist = d;
+                locked = n;
+              }
+            }
+          }
+          if (hud) {
+            hud.textContent = locked ? `SIGNAL LOCK: ${locked.label.toUpperCase()} · ONLINE` : 'MESH ONLINE · 14 NODES';
+          }
+          drawFn(locked);
+        };
+
+        if (window.p5) {
+          new window.p5((p) => {
+            let nodes = [];
+            p.setup = () => {
+              const w = p5Host.clientWidth || 960;
+              const h = p5Host.clientHeight || 220;
+              const c = p.createCanvas(w, h);
+              nodes = initMesh(w, h);
+              c.elt.addEventListener('pointermove', (e) => {
+                const rect = c.elt.getBoundingClientRect();
+                pointer.x = e.clientX - rect.left;
+                pointer.y = e.clientY - rect.top;
+                pointer.active = true;
+              });
+              c.elt.addEventListener('pointerleave', () => { pointer.active = false; });
+              c.elt.addEventListener('click', (e) => {
+                const rect = c.elt.getBoundingClientRect();
+                pulses.push({ x: e.clientX - rect.left, y: e.clientY - rect.top, r: 6, alpha: 0.9 });
+              });
+            };
+            p.windowResized = () => {
+              const w = p5Host.clientWidth || 960;
+              const h = p5Host.clientHeight || 220;
+              p.resizeCanvas(w, h);
+              nodes = initMesh(w, h);
+            };
+            p.draw = () => {
+              p.clear();
+              stepTopology(nodes, p.width, p.height, (locked) => {
+                for (let i = 0; i < nodes.length; i++) {
+                  for (let j = i + 1; j < nodes.length; j++) {
+                    const d = p.dist(nodes[i].x, nodes[i].y, nodes[j].x, nodes[j].y);
+                    if (d < 175) {
+                      const alpha = Math.round((1 - d / 175) * 140);
+                      p.stroke(37, 211, 102, alpha);
+                      p.strokeWeight(1);
+                      p.line(nodes[i].x, nodes[i].y, nodes[j].x, nodes[j].y);
+                    }
+                  }
+                }
+                if (pointer.active) {
+                  for (const n of nodes) {
+                    const d = p.dist(n.x, n.y, pointer.x, pointer.y);
+                    if (d < 165) {
+                      p.stroke(197, 155, 87, Math.round((1 - d / 165) * 200));
+                      p.strokeWeight(1.3);
+                      p.line(n.x, n.y, pointer.x, pointer.y);
+                    }
+                  }
+                }
+                for (let i = pulses.length - 1; i >= 0; i--) {
+                  const s = pulses[i];
+                  p.noFill();
+                  p.stroke(37, 211, 102, Math.round(s.alpha * 255));
+                  p.strokeWeight(1.5);
+                  p.circle(s.x, s.y, s.r * 2);
+                  s.r += 4.2;
+                  s.alpha *= 0.92;
+                  if (s.alpha < 0.04) pulses.splice(i, 1);
+                }
+                p.textFont('Inter, sans-serif');
+                p.textSize(10.5);
+                for (const n of nodes) {
+                  const isLock = locked === n;
+                  p.noStroke();
+                  p.fill(isLock || n.gold ? '#C59B57' : '#25D366');
+                  p.circle(n.x, n.y, (isLock ? n.r * 1.45 : n.r) * 2);
+                  p.fill(isLock ? '#FAFAFA' : '#CBD5E1');
+                  p.textAlign(p.CENTER, p.BOTTOM);
+                  p.text(n.label, n.x, n.y - 9);
+                }
+              });
+            };
+          }, p5Host);
+        } else {
+          // Native HTML5 Canvas fallback guarantees topology renders even if CDN fails
+          const cv = document.createElement('canvas');
+          p5Host.appendChild(cv);
+          const ctx = cv.getContext('2d');
+          let w = 960, h = 220, nodes = [];
+          const resize = () => {
+            const dpr = Math.min(window.devicePixelRatio || 1, 2);
+            w = p5Host.clientWidth || 960;
+            h = p5Host.clientHeight || 220;
+            cv.width = w * dpr;
+            cv.height = h * dpr;
+            ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+            nodes = initMesh(w, h);
+          };
+          resize();
+          window.addEventListener('resize', resize);
+          cv.addEventListener('pointermove', (e) => {
+            const rect = cv.getBoundingClientRect();
+            pointer.x = e.clientX - rect.left;
+            pointer.y = e.clientY - rect.top;
+            pointer.active = true;
+          });
+          cv.addEventListener('pointerleave', () => { pointer.active = false; });
+          cv.addEventListener('click', (e) => {
+            const rect = cv.getBoundingClientRect();
+            pulses.push({ x: e.clientX - rect.left, y: e.clientY - rect.top, r: 6, alpha: 0.9 });
+          });
+          const loop = () => {
+            ctx.clearRect(0, 0, w, h);
+            stepTopology(nodes, w, h, (locked) => {
+              for (let i = 0; i < nodes.length; i++) {
+                for (let j = i + 1; j < nodes.length; j++) {
+                  const d = Math.hypot(nodes[i].x - nodes[j].x, nodes[i].y - nodes[j].y);
+                  if (d < 175) {
+                    ctx.strokeStyle = `rgba(37,211,102,${((1 - d / 175) * 0.55).toFixed(3)})`;
+                    ctx.lineWidth = 1;
+                    ctx.beginPath();
+                    ctx.moveTo(nodes[i].x, nodes[i].y);
+                    ctx.lineTo(nodes[j].x, nodes[j].y);
+                    ctx.stroke();
+                  }
                 }
               }
-              const md = p.dist(a.x, a.y, p.mouseX, p.mouseY);
-              if (md < 130) {
-                p.stroke(37, 211, 102, p.map(md, 0, 130, 190, 0));
-                p.line(a.x, a.y, p.mouseX, p.mouseY);
+              if (pointer.active) {
+                for (const n of nodes) {
+                  const d = Math.hypot(n.x - pointer.x, n.y - pointer.y);
+                  if (d < 165) {
+                    ctx.strokeStyle = `rgba(197,155,87,${((1 - d / 165) * 0.78).toFixed(3)})`;
+                    ctx.lineWidth = 1.3;
+                    ctx.beginPath();
+                    ctx.moveTo(n.x, n.y);
+                    ctx.lineTo(pointer.x, pointer.y);
+                    ctx.stroke();
+                  }
+                }
               }
-              p.noStroke();
-              p.fill(md < 130 ? '#25D366' : '#C59B57');
-              p.circle(a.x, a.y, 4);
-            }
+              for (let i = pulses.length - 1; i >= 0; i--) {
+                const s = pulses[i];
+                ctx.strokeStyle = `rgba(37,211,102,${s.alpha.toFixed(3)})`;
+                ctx.lineWidth = 1.5;
+                ctx.beginPath();
+                ctx.arc(s.x, s.y, s.r, 0, Math.PI * 2);
+                ctx.stroke();
+                s.r += 4.2;
+                s.alpha *= 0.92;
+                if (s.alpha < 0.04) pulses.splice(i, 1);
+              }
+              ctx.font = '600 10.5px Inter, sans-serif';
+              ctx.textAlign = 'center';
+              for (const n of nodes) {
+                const isLock = locked === n;
+                ctx.fillStyle = isLock || n.gold ? '#C59B57' : '#25D366';
+                ctx.beginPath();
+                ctx.arc(n.x, n.y, isLock ? n.r * 1.45 : n.r, 0, Math.PI * 2);
+                ctx.fill();
+                ctx.fillStyle = isLock ? '#FAFAFA' : '#CBD5E1';
+                ctx.fillText(n.label, n.x, n.y - 9);
+              }
+            });
+            requestAnimationFrame(loop);
           };
-        }, p5Host);
-        if ('IntersectionObserver' in window) {
-          new IntersectionObserver((entries) => { active = entries[0].isIntersecting; }).observe(p5Host);
+          loop();
         }
       }
 
@@ -740,7 +937,7 @@
           item.c.style.order = String(rank);
           item.c.hidden = !catMatch || (rank >= 4 && item.s < 0.22);
         });
-        aiStatus.textContent = `Transformers.js semantic ranking active for "${q}"`;
+        aiStatus.textContent = `Semantic ranking active for "${q}"`;
       } else {
         applyFilters();
       }
@@ -749,8 +946,8 @@
     aiBtn?.addEventListener('click', async () => {
       if (embedder) return;
       aiBtn.disabled = true;
-      aiBtn.textContent = 'Loading MiniLM...';
-      aiStatus.textContent = 'Loading Xenova/all-MiniLM-L6-v2 WebAssembly via Transformers.js...';
+      aiBtn.textContent = 'Loading Semantic Model...';
+      aiStatus.textContent = 'Loading local browser embeddings model (cached after first load)...';
       try {
         const { pipeline } = await import('https://cdn.jsdelivr.net/npm/@huggingface/transformers@3.1.2');
         embedder = await pipeline('feature-extraction', 'Xenova/all-MiniLM-L6-v2');
@@ -760,11 +957,11 @@
           vecs.push(res.data);
         }
         cardVecs = vecs;
-        aiBtn.textContent = 'Transformers.js Active ✓';
-        aiStatus.textContent = 'Neural vector search ready (100% in-browser, zero backend keys).';
+        aiBtn.textContent = 'Semantic Search Active ✓';
+        aiStatus.textContent = 'In-browser neural vector search ready (100% local, zero backend keys).';
       } catch {
         aiBtn.disabled = false;
-        aiBtn.textContent = 'Retry Vector Search ⚡';
+        aiBtn.textContent = 'Retry Semantic Search ⚡';
         aiStatus.textContent = 'Model download failed; keyword + category filter remains active.';
       }
     });
