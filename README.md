@@ -1,51 +1,32 @@
-# Amit Sharma (Aemy / @1nsharma) — Official Engineering & Venture Hub
+# Amit Sharma (Aemy / @1nsharma) — Founder Hub
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Founder-Amit%20Sharma-00f0ff?style=for-the-badge" alt="Founder">
-  <img src="https://img.shields.io/badge/Holding-1nsharma--labs-10b981?style=for-the-badge" alt="1nsharma Labs">
-  <img src="https://img.shields.io/badge/Origin-Kanpur%2C%20India-ff9933?style=for-the-badge" alt="Made in India">
-  <img src="https://img.shields.io/badge/Settlement-Direct%20UPI-a855f7?style=for-the-badge" alt="Direct UPI">
-  <img src="https://img.shields.io/badge/License-MIT-blue?style=for-the-badge" alt="MIT License">
-</p>
+[![Live Founder Hub](https://img.shields.io/badge/Live_Site-1nsharma.github.io-25D366?style=for-the-badge)](https://1nsharma.github.io/)
+[![AEMY Org Portal](https://img.shields.io/badge/Org_Portal-1nsharma--labs.github.io-C59B57?style=for-the-badge)](https://1nsharma-labs.github.io/)
+[![UDYAM Verified](https://img.shields.io/badge/UDYAM-UP--43--0216729-090B10?style=for-the-badge)](https://1nsharma-labs.github.io/)
 
-Official GitHub Pages hub for **Amit Sharma (@1nsharma)** — AI Systems Builder, Open-Source Developer Infrastructure Creator, and Founder of **[1nsharma-labs](https://github.com/1nsharma-labs)**.
+Official engineering &amp; founder portal for **Amit Sharma (Aemy / `@1nsharma`)** — Founder of **AEMY Intelligence Labs** (`UDYAM-UP-43-0216729`, Kanpur, India).
 
-🌐 **Live Website:** [1nsharma.github.io](https://1nsharma.github.io/)
+![Amit Sharma Founder Hub Snapshot](https://1nsharma.github.io/preview.png)
 
----
+## Ecosystem Hubs & Live Platforms
+- **Founder Hub (This Site):** [https://1nsharma.github.io/](https://1nsharma.github.io/)
+- **AEMY Intelligence Labs Org Portal:** [https://1nsharma-labs.github.io/](https://1nsharma-labs.github.io/)
+- **45+ Systems &amp; Client Explorer:** [https://1nsharma-labs.github.io/1nsharma-labs/](https://1nsharma-labs.github.io/1nsharma-labs/)
+- **DukaanMitra Studio &amp; MitraOS:** [https://dukaanmitra-studio-six.vercel.app/](https://dukaanmitra-studio-six.vercel.app/) · [https://dukaanmitra.vercel.app/en/](https://dukaanmitra.vercel.app/en/)
+- **SuperHyperSource Open-Core Hub:** [https://github.com/superhypersource](https://github.com/superhypersource)
 
-## 🏛️ Flagship Ventures & Ecosystem
+## Flagship Open-Source Systems
+- **[SLASH / SlashGraph](https://1nsharma-labs.github.io/slashgraph/)** — Turns repos &amp; schemas into architecture intelligence graphs
+- **[PromptArmor](https://1nsharma-labs.github.io/promptarmor/)** — Sub-2ms prompt injection &amp; LLM guardrail firewall
+- **[TokenArmor](https://1nsharma-labs.github.io/tokenarmor/)** — AI Gateway &amp; Token FinOps Firewall
+- **[DroidArmor](https://1nsharma-labs.github.io/droidarmor/)** — Autonomous Android ADB AI Agent CLI
+- **[SecretArmor](https://1nsharma-labs.github.io/secretarmor/)** — Zero-Trust Secret Sprawl Prevention Firewall
+- **[OmniMCP](https://1nsharma-labs.github.io/omnimcp/)** — Universal Model Context Protocol Workspace
 
-### 💼 Commercial Operating Systems (`venture/*`)
-- **[Agency-OS](https://github.com/1nsharma-labs/agency-os)**: The complete business operating system for digital agencies, dev shops, and freelance software engineers. Client onboarding, scope proposals, milestone Kanban, 18% GST tax invoicing, and direct UPI settlement.
-- **[Restaurant-OS](https://github.com/1nsharma-labs/restaurant-os)**: Open-source restaurant, cafe, and cloud kitchen operating system with zero-commission QR menus, KDS, and direct table UPI settlement.
-- **[Course-OS](https://github.com/1nsharma-labs/course-os)**: Open-source interactive learning and course platform with in-browser code labs, invariant testing, and verifiable certificates.
-- **[AlgoYouTube-OS](https://github.com/1nsharma-labs/algoyoutube-os)**: AI content intelligence platform for YouTube creators with automated research and Recordly integration.
-- **[TokenArmor](https://github.com/1nsharma-labs/tokenarmor)**: Open-source AI gateway and token FinOps firewall for OpenAI, Anthropic, and Gemini.
+## Credentials &amp; Contact
+- **ORCID:** [`0009-0005-4903-4636`](https://orcid.org/0009-0005-4903-4636)
+- **GitHub Sponsors:** [github.com/sponsors/1nsharma](https://github.com/sponsors/1nsharma)
+- **Public Contact:** `hello@aemy.in`
 
-### 🌐 BharatStack Developer Tooling (`opensource/*`)
-- **[Bharat UPI-QR (`upiqr`)](https://github.com/1nsharma-labs/upiqr)**: Zero-dependency NPCI UPI QR code generator, terminal ASCII preview, 18% GST calculation engine, and native Model Context Protocol (MCP) server.
-- **[Bharat-GST-Billing](https://github.com/1nsharma-labs/bharat-gst-billing)**: Free, offline-first open-source GST billing and invoice engine for Indian SMB merchants, freelancers, and dev shops.
-- **[UPI-PG](https://github.com/1nsharma-labs/upi-pg)**: Open-source zero-fee UPI payment gateway and webhook callback handler for Indian online businesses.
-- **[OmniMCP](https://github.com/1nsharma-labs/omnimcp)**: Universal Model Context Protocol (MCP) hub and autonomous agent workspace for desktop, mobile, and CLI.
-
-### 🔬 Sovereign Systems & R&D (`rd-lab/*`)
-- **[SLASH](https://github.com/1nsharma/SLASH)**: Turns URLs, GitHub repos, and API schemas into one unified 4-zone business intelligence graph and runnable app bundle.
-- **[DukaanMitra / MitraOS](https://github.com/1nsharma/Dukaanmitra-MitraOS)**: Event-driven WhatsApp-first CRM and deterministic ledger for Indian SMB merchants.
-- **[AMIX](https://github.com/1nsharma-labs/amix)**: Sovereign Indian AI architecture and 12-agent fleet engine from AI to Super Intelligence.
-
----
-
-## 💼 Sponsorship, Support & Direct Settlement
-
-All ventures and developer tools support direct, zero-fee sovereign settlement:
-
-- **Founder Email:** [amitsharma99976@gmail.com](mailto:amitsharma99976@gmail.com)
-- **Direct UPI & Bank Transfer:** `6393741171@upi` • PhonePe / Google Pay / Paytm: `6393741171`
-- **Global Sponsorship:** [polar.sh/1nsharma-labs](https://polar.sh/1nsharma-labs) • [GitHub Sponsors](https://github.com/sponsors/1nsharma)
-- **Organization:** [github.com/1nsharma-labs](https://github.com/1nsharma-labs)
-
----
-
-## 📄 License
+## License
 Open-source under the [MIT License](LICENSE).
