@@ -1,23 +1,31 @@
 # Amit Sharma (Aemy / @1nsharma)
 
-> AI Systems Builder, Full-Stack Engineer, and SEO/AEO/GEO Strategist based in Kanpur, Uttar Pradesh, India. Founder of AEMY Intelligence Labs (1nsharma-labs) and creator of SLASH and DukaanMitra (MitraOS).
+> AI Systems Builder, Full-Stack Engineer, and SEO/AEO/GEO Strategist based in Kanpur, Uttar Pradesh, India. Founder of AEMY Intelligence Labs (1nsharma-labs) and creator of SLASH and DukaanMitra (MitraOS). Context over hype.
 
-## Identity & Links
-- Official Hub: https://1nsharma.github.io/
+## Work
+- Now: Founder & AI Systems Architect at AEMY Intelligence Labs (https://github.com/1nsharma-labs)
+- Now: Creator of SLASH — Repo & URL Intelligence OS (https://github.com/1nsharma/SLASH)
+- Now: Creator of DukaanMitra / MitraOS — WhatsApp CRM for Bharat (https://dukaanmitra-ai.github.io/Dukaanmitra.in/)
+
+## Flagship Projects
+- SLASH: Turn URLs, repositories, and OpenAPI/DB schemas into a 4-zone architecture graph and runnable app bundle. https://github.com/1nsharma/SLASH
+- DukaanMitra / MitraOS: Event-driven, WhatsApp-first CRM and deterministic accounting ledger for Indian SMB merchants. https://dukaanmitra-ai.github.io/Dukaanmitra.in/
+- mcp-forge: Zero-bloat CLI converting OpenAPI 3.0/3.1 specs into runnable TypeScript MCP servers with Zod validation. https://github.com/1nsharma/mcp-forge
+- SlashGraph: Zero-token AST & codebase intelligence graph with a native MCP server. https://github.com/1nsharma-labs/slashgraph
+- TokenArmor: Open-source AI gateway and LLM token FinOps firewall. https://github.com/1nsharma-labs/tokenarmor
+- PromptArmor: Sub-2ms prompt injection and jailbreak guardrail firewall. https://github.com/1nsharma-labs/promptarmor
+- DevDaemon: Autonomous terminal error interceptor and diagnostics MCP daemon. https://github.com/1nsharma-labs/devdaemon
+- DroidArmor: Autonomous AI mobile agent and fast ADB automation CLI. https://github.com/1nsharma-labs/droidarmor
+- OmniMCP: Universal Model Context Protocol hub across desktop, mobile, and CLI. https://github.com/1nsharma-labs/omnimcp
+- RepoStitch: Stitch open-source GitHub repos into one playable frontend in WebContainers. https://github.com/1nsharma-labs/repostitch
+
+## Skills
+TypeScript, Next.js, Node.js, Python, PostgreSQL, Redis, MCP, Docker, Ollama, React Flow, Flutter, Technical SEO / AEO / GEO
+
+## Links
+- Website: https://1nsharma.github.io/
 - Labs Portal: https://1nsharma-labs.github.io/1nsharma-labs/
-- GitHub Profile: https://github.com/1nsharma
-- GitHub Organization: https://github.com/1nsharma-labs
+- GitHub: https://github.com/1nsharma
+- GitHub Org: https://github.com/1nsharma-labs
 - Dev.to: https://dev.to/ameyinsisde
-- Open-Source Sponsorship: https://github.com/sponsors/1nsharma
-
-## Flagship Open-Source Projects
-- [SLASH](https://github.com/1nsharma/SLASH): Unified GitHub Repository, URL, and API/DB Schema intelligence engine that maps fragmented codebases into a 4-zone architecture graph and runnable application bundle.
-- [SlashGraph](https://github.com/1nsharma-labs/slashgraph): Zero-token AST & codebase intelligence graph with a native Model Context Protocol (MCP) server for Claude Desktop and Cursor.
-- [DukaanMitra / MitraOS](https://dukaanmitra-ai.github.io/Dukaanmitra.in/): Event-driven, WhatsApp-first CRM and deterministic accounting ledger for Indian SMB merchants without recurring cloud SaaS bloat.
-- [DevDaemon](https://github.com/1nsharma-labs/devdaemon): Terminal error interceptor, zombie port killer, and shell diagnostics MCP connector.
-- [TokenArmor](https://github.com/1nsharma-labs/tokenarmor): Open-source AI gateway and LLM token FinOps firewall with caching, hard budget caps, and PII masking.
-
-## Services & Commercial Capabilities
-- Custom AI automation pipelines (self-hosted n8n, Ollama, MCP servers)
-- WhatsApp-first lead, booking, and operations automation for Indian SMBs
-- Technical SEO, Answer Engine Optimization (AEO), and Generative Engine Optimization (GEO)
+- Sponsors: https://github.com/sponsors/1nsharma
