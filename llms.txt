@@ -24,6 +24,9 @@ TypeScript, Next.js, Node.js, Python, PostgreSQL, Redis, MCP, Docker, Ollama, Re
 
 ## Links
 - Website: https://1nsharma.github.io/
+- Stack Intelligence Engine (Wappalyzer → GitHub): https://1nsharma.github.io/stack
+- Machine-readable Stack Schema: https://1nsharma.github.io/data/stack-intel.json
+- Projects Catalog: https://1nsharma.github.io/projects
 - Labs Portal: https://1nsharma-labs.github.io/1nsharma-labs/
 - GitHub: https://github.com/1nsharma
 - GitHub Org: https://github.com/1nsharma-labs

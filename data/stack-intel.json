@@ -1,0 +1,68 @@
+{
+  "updatedAt": "2026-12-28",
+  "source": "1nsharma-verified-baseline",
+  "owner": "1nsharma",
+  "domains": [
+    {
+      "name": "SLASH",
+      "url": "https://github.com/1nsharma/SLASH",
+      "detected": [
+        { "tool": "Next.js", "category": "UI / Frontend", "feature": "App Router + SSR & static bundle generation" },
+        { "tool": "TypeScript", "category": "Core Infra", "feature": "Strict AST & graph type safety" },
+        { "tool": "React Flow", "category": "UI / Frontend", "feature": "Interactive 4-zone architecture graph" },
+        { "tool": "Docker", "category": "DevOps / Hosting", "feature": "Reproducible local & sandboxed runtime" },
+        { "tool": "Ollama", "category": "AI / Agents", "feature": "Local zero-cost LLM inference" }
+      ]
+    },
+    {
+      "name": "1nsharma.github.io",
+      "url": "https://1nsharma.github.io/",
+      "detected": [
+        { "tool": "Next.js", "category": "UI / Frontend", "feature": "Static export (`output: 'export'`)" },
+        { "tool": "React", "category": "UI / Frontend", "feature": "Interactive widgets, Bento & X-Ray UI" },
+        { "tool": "GitHub Pages", "category": "DevOps / Hosting", "feature": "Zero-cost static hosting on main" },
+        { "tool": "Fastly", "category": "DevOps / Hosting", "feature": "Edge CDN delivery via GitHub Pages" },
+        { "tool": "Varnish", "category": "DevOps / Hosting", "feature": "HTTP edge caching layer" },
+        { "tool": "Open Graph", "category": "Analytics / SEO", "feature": "Social cards + llms.txt & JSON-LD" }
+      ]
+    },
+    {
+      "name": "DukaanMitra / MitraOS",
+      "url": "https://dukaanmitra-ai.github.io/Dukaanmitra.in/",
+      "detected": [
+        { "tool": "TypeScript", "category": "Core Infra", "feature": "Deterministic ledger & event engine" },
+        { "tool": "Node.js", "category": "Core Infra", "feature": "Low-latency WhatsApp webhook service" },
+        { "tool": "PostgreSQL", "category": "Data & State", "feature": "ACID merchant accounting store" },
+        { "tool": "WhatsApp API", "category": "AI / Agents", "feature": "SMB-first conversational rails" }
+      ]
+    },
+    {
+      "name": "mcp-forge",
+      "url": "https://github.com/1nsharma/mcp-forge",
+      "detected": [
+        { "tool": "TypeScript", "category": "Core Infra", "feature": "Generated strict MCP tool handlers" },
+        { "tool": "Node.js", "category": "Core Infra", "feature": "Zero-bloat CLI runtime" },
+        { "tool": "MCP SDK", "category": "AI / Agents", "feature": "Native stdio Model Context Protocol" },
+        { "tool": "Zod", "category": "Security", "feature": "Runtime input/output schema validation" }
+      ]
+    },
+    {
+      "name": "TokenArmor & PromptArmor",
+      "url": "https://github.com/1nsharma-labs/tokenarmor",
+      "detected": [
+        { "tool": "Node.js", "category": "Core Infra", "feature": "Sub-2ms guardrail proxy layer" },
+        { "tool": "Redis", "category": "Data & State", "feature": "Semantic response cache & budget caps" },
+        { "tool": "Prompt Guard", "category": "Security", "feature": "Injection, jailbreak & PII firewall" }
+      ]
+    }
+  ],
+  "skillsMatrix": {
+    "Core Infra": ["TypeScript", "Node.js", "Python", "Docker"],
+    "AI / Agents": ["MCP SDK", "Ollama", "WhatsApp API", "Gemini API"],
+    "UI / Frontend": ["Next.js", "React", "React Flow", "Flutter"],
+    "Data & State": ["PostgreSQL", "Redis", "SQLite"],
+    "DevOps / Hosting": ["GitHub Pages", "Cloudflare", "Fastly", "Varnish"],
+    "Security": ["Zod", "Prompt Guard", "SecretArmor"],
+    "Analytics / SEO": ["Open Graph", "llms.txt", "GoatCounter", "Technical SEO / AEO"]
+  }
+}
